@@ -1,0 +1,17 @@
+# Dependências e ambiente
+node_modules/
+.env
+.env.*
+
+# Arquivos temporários e de sistema
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
