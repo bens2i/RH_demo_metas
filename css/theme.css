@@ -1,1 +1,106 @@
 /* theme.css — Variáveis CSS (tema claro/escuro pastel) e tipografia */
+
+:root,
+[data-theme="light"] {
+  --bg-page: #f4f6fb;
+  --bg-surface: #ffffff;
+  --bg-subtle: #edf1f9;
+  --bg-input: #ffffff;
+
+  --text-primary: #1a2234;
+  --text-secondary: #4a5568;
+  --text-muted: #5c687d;
+
+  --border-color: #d6deed;
+  --border-strong: #b6c3dc;
+
+  --accent-primary: #4b5fd6;
+  --accent-primary-hover: #3b4ec2;
+  --accent-primary-soft: #e6eaff;
+  --accent-on-primary: #ffffff;
+
+  --success-bg: #e3f5ec;
+  --success-text: #155c3c;
+  --warning-bg: #fef3d9;
+  --warning-text: #7a4b00;
+  --danger-bg: #fde8e8;
+  --danger-text: #8c1d1d;
+  --info-bg: #e3f0fd;
+  --info-text: #184e87;
+
+  --shadow-sm: 0 1px 3px rgba(26, 34, 52, 0.06);
+  --shadow-md: 0 4px 12px rgba(26, 34, 52, 0.08);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+[data-theme="dark"] {
+  --bg-page: #121622;
+  --bg-surface: #1b2133;
+  --bg-subtle: #232b42;
+  --bg-input: #151a28;
+
+  --text-primary: #eef2fa;
+  --text-secondary: #c2cbe0;
+  --text-muted: #9aa6c2;
+
+  --border-color: #2f3a56;
+  --border-strong: #435278;
+
+  --accent-primary: #8fa2ff;
+  --accent-primary-hover: #a6b5ff;
+  --accent-primary-soft: #263052;
+  --accent-on-primary: #0f1422;
+
+  --success-bg: #17382b;
+  --success-text: #8ae0b8;
+  --warning-bg: #3d2e12;
+  --warning-text: #f7ce74;
+  --danger-bg: #3f1c20;
+  --danger-text: #f59b9b;
+  --info-bg: #18304a;
+  --info-text: #8ec5fc;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.36);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.5;
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, h2, h3, h4 {
+  margin: 0 0 0.5rem 0;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+p {
+  margin: 0 0 0.75rem 0;
+  color: var(--text-secondary);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}

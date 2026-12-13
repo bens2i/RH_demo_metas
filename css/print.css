@@ -1,1 +1,40 @@
 /* print.css — Estilos dedicados (@media print) para Extrato Individual */
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .app-header,
+  .app-nav,
+  .app-footer,
+  #global-alert,
+  .no-print,
+  .tab-panel:not(#view-statement) {
+    display: none !important;
+  }
+
+  #view-statement {
+    display: block !important;
+  }
+
+  .app-main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .card,
+  .statement-box {
+    border: 1px solid #333333 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    page-break-inside: avoid;
+  }
+
+  .statement-total {
+    background: #f0f0f0 !important;
+    border: 1px solid #333333 !important;
+  }
+}

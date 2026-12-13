@@ -9,7 +9,57 @@
   <link rel="stylesheet" href="css/print.css" media="print">
 </head>
 <body>
-  <div id="app"></div>
+  <header class="app-header">
+    <div class="header-inner">
+      <div>
+        <h1 class="brand-title">Simulador &amp; Motor de Metas e Bônus</h1>
+        <p class="brand-subtitle">Cálculo determinístico em 3 níveis, auditoria e simulação de PLR (100% client-side)</p>
+      </div>
+      <div class="btn-group">
+        <button type="button" id="btn-theme-toggle" class="btn" aria-label="Alternar tema claro ou escuro">
+          Tema Escuro
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="app-nav" aria-label="Navegação principal">
+    <div class="nav-tabs" role="tablist">
+      <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="params">
+        1. Parâmetros &amp; Base
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="simulator">
+        2. Simulador de Cenários
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="dashboard">
+        3. Dashboard Gerencial
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="statement">
+        4. Extrato Individual
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="export">
+        5. Exportação Folha
+      </button>
+    </div>
+  </nav>
+
+  <main class="app-main">
+    <div id="global-alert" class="alert alert-danger hidden" role="alert"></div>
+
+    <section id="view-params" class="tab-panel active" role="tabpanel"></section>
+    <section id="view-simulator" class="tab-panel" role="tabpanel"></section>
+    <section id="view-dashboard" class="tab-panel" role="tabpanel"></section>
+    <section id="view-statement" class="tab-panel" role="tabpanel"></section>
+    <section id="view-export" class="tab-panel" role="tabpanel"></section>
+  </main>
+
+  <footer class="app-footer">
+    Motor de Metas e Bônus (RH / PLR) — Processamento 100% local no navegador. Nenhum dado é enviado a servidores externos.
+  </footer>
+
+  <!-- Bibliotecas estáticas fixadas via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <script type="module" src="src/main.js"></script>
 </body>
 </html>
